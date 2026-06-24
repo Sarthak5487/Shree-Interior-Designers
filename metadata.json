@@ -1,0 +1,6 @@
+{
+  "name": "Shree Interiors Badlapur",
+  "description": "Premium residential and commercial interior designers in Badlapur, Maharashtra. Includes interactive portfolio, budget estimator, Google Business Profile builder, and custom poster designer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
